@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("arraysEListas")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2752aadae0a16534840c47f641e8a46e7d4fbd12")]
 [assembly: System.Reflection.AssemblyProductAttribute("arraysEListas")]
 [assembly: System.Reflection.AssemblyTitleAttribute("arraysEListas")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
