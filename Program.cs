@@ -48,25 +48,44 @@
 
 // }
 
-Console.WriteLine("Quantas notas deseja inserir?");
- int arrayTam = int.Parse(Console.ReadLine());
+// Console.WriteLine("Quantas notas deseja inserir?");
+//  int arrayTam = int.Parse(Console.ReadLine());
 
-float[] notas = new float[arrayTam];
-float media = 0;
+// float[] notas = new float[arrayTam];
+// float media = 0;
 
- for(int i = 0; i < arrayTam; i++)
- {
-     Console.WriteLine($"Digite a nota {i+1}: ");
-     notas[i] = float.Parse(Console.ReadLine());
-     media = media + notas[i];
- }
+//  for(int i = 0; i < arrayTam; i++)
+//  {
+//      Console.WriteLine($"Digite a nota {i+1}: ");
+//      notas[i] = float.Parse(Console.ReadLine());
+//      media += notas[i];
+//  }
 
 
-for(int i = 0; i < arrayTam; i++)
- {
-     Console.WriteLine($"Nota {i+1}: {notas[i]} ");
-     
- }
+// for(int i = 0; i < arrayTam; i++)
+//  {
+//      Console.WriteLine($"Nota {i+1}: {notas[i]} ");
 
- Console.WriteLine($"A Média das {arrayTam} notas é: {media/arrayTam}");
+//  }
 
+//  Console.WriteLine($"A Média das {arrayTam} notas é: {media/arrayTam}");
+
+//
+
+List<string> nomes = new List<string>();
+string nomeDigitado;
+
+do
+{
+    Console.WriteLine("Digite um nome para adicionar a lista: ");
+    nomeDigitado = Console.ReadLine();
+    if(nomeDigitado != "sair"){
+    nomes.Add(nomeDigitado);
+    }
+
+}while(nomeDigitado != "sair");
+
+foreach(string nomeNaLista in nomes)
+{
+    Console.WriteLine(nomeNaLista);
+}
